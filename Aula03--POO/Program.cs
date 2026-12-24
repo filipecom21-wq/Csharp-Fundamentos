@@ -1,4 +1,10 @@
-﻿public interface IPagamento
+﻿
+var pedidoPix = new Pedido(100m, new PagamentoPix());
+pedidoPix.Finalizar();
+
+var pedidoCartao = new Pedido(250m, new PagamentoCartao());
+pedidoCartao.Finalizar();
+public interface IPagamento
 {
     public void Pagar(decimal valor);
 }
